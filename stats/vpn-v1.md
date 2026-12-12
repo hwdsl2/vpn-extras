@@ -1,6 +1,6 @@
 # VPN Usage Counts
 
-Last updated: `2026-12-11T18:22:58Z`
+Last updated: `2026-12-12T17:01:20Z`
 
 Counts are approximate GitHub release asset download counts, not unique users or active installs.
 
@@ -8,23 +8,23 @@ Counts are approximate GitHub release asset download counts, not unique users or
 
 | Metric | Count |
 |---|---:|
-| all | 1726 |
-| deploy | 1225 |
+| all | 1729 |
+| deploy | 1228 |
 | upgrade | 501 |
 
 ## By Component
 
 | Name | Count |
 |---|---:|
-| headscale | 224 |
-| openvpn | 871 |
+| headscale | 225 |
+| openvpn | 873 |
 | wireguard | 631 |
 
 ## By Architecture
 
 | Name | Count |
 |---|---:|
-| amd64 | 1301 |
+| amd64 | 1304 |
 | arm64 | 314 |
 | armv7 | 68 |
 | other | 43 |
@@ -33,7 +33,7 @@ Counts are approximate GitHub release asset download counts, not unique users or
 
 | Asset | Count |
 |---|---:|
-| `vpn-v1-headscale-deploy-amd64` | 120 |
+| `vpn-v1-headscale-deploy-amd64` | 121 |
 | `vpn-v1-headscale-deploy-arm64` | 24 |
 | `vpn-v1-headscale-deploy-armv7` | 6 |
 | `vpn-v1-headscale-deploy-other` | 6 |
@@ -41,7 +41,7 @@ Counts are approximate GitHub release asset download counts, not unique users or
 | `vpn-v1-headscale-upgrade-arm64` | 12 |
 | `vpn-v1-headscale-upgrade-armv7` | 7 |
 | `vpn-v1-headscale-upgrade-other` | 7 |
-| `vpn-v1-openvpn-deploy-amd64` | 546 |
+| `vpn-v1-openvpn-deploy-amd64` | 548 |
 | `vpn-v1-openvpn-deploy-arm64` | 104 |
 | `vpn-v1-openvpn-deploy-armv7` | 10 |
 | `vpn-v1-openvpn-deploy-other` | 7 |
