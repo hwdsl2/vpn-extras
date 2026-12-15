@@ -1,14 +1,14 @@
 {
   "by_arch": {
-    "amd64": 1312,
-    "arm64": 318,
-    "armv7": 68,
+    "amd64": 1315,
+    "arm64": 319,
+    "armv7": 70,
     "other": 43
   },
   "by_component": {
     "headscale": 226,
-    "openvpn": 883,
-    "wireguard": 632
+    "openvpn": 886,
+    "wireguard": 635
   },
   "counts": {
     "vpn-v1-headscale-deploy-amd64": 121,
@@ -19,7 +19,7 @@
     "vpn-v1-headscale-upgrade-arm64": 12,
     "vpn-v1-headscale-upgrade-armv7": 7,
     "vpn-v1-headscale-upgrade-other": 7,
-    "vpn-v1-openvpn-deploy-amd64": 552,
+    "vpn-v1-openvpn-deploy-amd64": 555,
     "vpn-v1-openvpn-deploy-arm64": 107,
     "vpn-v1-openvpn-deploy-armv7": 10,
     "vpn-v1-openvpn-deploy-other": 7,
@@ -28,22 +28,22 @@
     "vpn-v1-openvpn-upgrade-armv7": 6,
     "vpn-v1-openvpn-upgrade-other": 7,
     "vpn-v1-wireguard-deploy-amd64": 330,
-    "vpn-v1-wireguard-deploy-arm64": 45,
-    "vpn-v1-wireguard-deploy-armv7": 20,
+    "vpn-v1-wireguard-deploy-arm64": 46,
+    "vpn-v1-wireguard-deploy-armv7": 22,
     "vpn-v1-wireguard-deploy-other": 7,
     "vpn-v1-wireguard-upgrade-amd64": 143,
     "vpn-v1-wireguard-upgrade-arm64": 59,
     "vpn-v1-wireguard-upgrade-armv7": 19,
     "vpn-v1-wireguard-upgrade-other": 9
   },
-  "generated_at": "2026-12-14T17:41:35Z",
+  "generated_at": "2026-12-15T21:51:21Z",
   "owner": "hwdsl2",
   "release_id": 58486377,
   "repo": "vpn-extras",
   "tag": "v1.1.0",
   "totals": {
-    "all": 1741,
-    "deploy": 1235,
+    "all": 1747,
+    "deploy": 1241,
     "upgrade": 506
   }
 }
